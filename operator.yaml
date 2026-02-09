@@ -1,0 +1,11 @@
+operator:
+  address: 0x9f21C987f5d1F582351f77d1E8d0944CaEb58093
+  earnings_receiver_address: 0x9f21C987f5d1F582351f77d1E8d0944CaEb58093
+  delegation_approver_address: 0x0000000000000000000000000000000000000000
+  staker_opt_out_window_blocks: 50400
+  metadata_url: "https://raw.githubusercontent.com/gotravelx/eigenlayer-metadata/prod/metadata.json"  # TODO: Host your metadata.json and update this URL
+el_delegation_manager_address: 0xD4A7E1Bd8015057293f0D0A557088c286942e84b # TODO: Verify this is correct for your network (Mainnet or sepolia)
+eth_rpc_url: https://eth-sepolia.g.alchemy.com/v2/q6duOyygptWfMta6ldcoJ # TODO: Replace with your ETH RPC URL
+private_key_store_path: /home/parmanand/.eigenlayer/operator_keys/operator-ecdsa.ecdsa.key.json
+signer_type: local_keystore
+chain_id: 11155111
